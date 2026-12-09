@@ -31,6 +31,7 @@ mediana = np.median(array_custo_total)
 print(f'\n\nMédia: {media}')
 print(f'Mediana: {mediana}')
 
+# Medidas de Posição 
 # Obtendo os Quartis
 q1 = np.quantile(array_custo_total, 0.25)
 q2 = np.quantile(array_custo_total, 0.50)
@@ -41,5 +42,5 @@ print(f'Q1: {q1}')
 print(f'Q2: {q2}')
 print(f'Q3: {q3}')
 
-
-
+print('\n\nProdutos com mais Custos')
+print(df_planilha_de_custo[df_planilha_de_custo['Custo Total (R$)'] > q3])
