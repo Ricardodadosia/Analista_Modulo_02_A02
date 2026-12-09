@@ -26,5 +26,19 @@ print(df_planilha_de_custo[['Produto', 'Custo Total (R$)']])
 array_custo_total = np.array(df_planilha_de_custo['Custo Total (R$)'])
 
 media = np.mean(array_custo_total)
+mediana = np.median(array_custo_total)
 
 print(f'\n\nMédia: {media}')
+print(f'Mediana: {mediana}')
+
+# Obtendo os Quartis
+q1 = np.quantile(array_custo_total, 0.25)
+q2 = np.quantile(array_custo_total, 0.50)
+q3 = np.quantile(array_custo_total, 0.75)
+
+print(f'\n\nQuartil: ')
+print(f'Q1: {q1}')
+print(f'Q2: {q2}')
+print(f'Q3: {q3}')
+
+
